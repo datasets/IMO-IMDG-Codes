@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/IMO-IMDG-Codes"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Official IMDG Codes for use in transport of dangerous goods as described by the IMO
+Dangerous goods shipped by sea fall into nine hazard classes, from explosives to radioactive material, split into 20 classes and divisions in all; explosives alone have six. The list gives each class and division with a short description, from the International Maritime Organization's IMDG Code.
 
 ## Data
 
