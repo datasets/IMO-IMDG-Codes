@@ -4,7 +4,7 @@
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
-      "path": "http://opendatacommons.org/licenses/pddl/",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
       "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
@@ -18,7 +18,7 @@
     },
     {
       "name": "Gov.uk",
-      "path": "https://www.gov.uk/guidance/moving-dangerous-goods",
+      "path": "https://www.gov.uk/moving-dangerous-goods/what-are-dangerous-goods",
       "title": "UK government: moving dangerous goods"
     }
   ],

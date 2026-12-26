@@ -4,7 +4,7 @@ Dangerous goods shipped by sea fall into nine hazard classes, from explosives to
 
 ## Data
 
-The classes are those of the International Maritime Dangerous Goods (IMDG) Code, kept by the [International Maritime Organization](https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx). The UK government [lists the same classes with examples](https://www.gov.uk/guidance/moving-dangerous-goods). Classes 3, 7, 8 and 9 have no divisions, so they appear as 3.0, 7.0, 8.0 and 9.0.
+The classes are those of the International Maritime Dangerous Goods (IMDG) Code, kept by the [International Maritime Organization](https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx). The UK government [lists the same classes with examples](https://www.gov.uk/moving-dangerous-goods/what-are-dangerous-goods). Classes 3, 7, 8 and 9 have no divisions, so they appear as 3.0, 7.0, 8.0 and 9.0.
 
 ## License
 
