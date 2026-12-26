@@ -13,13 +13,13 @@
   "sources": [
     {
       "name": "IMO",
-      "path": "http://www.imo.org/blast/mainframe.asp?topic_id=158",
-      "title": "IMO"
+      "path": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx",
+      "title": "International Maritime Organization: dangerous goods"
     },
     {
       "name": "Gov.uk",
-      "path": "https://www.gov.uk/guidance/moving-dangerous-goods#the-classification-of-dangerous-goods",
-      "title": "Gov.uk"
+      "path": "https://www.gov.uk/guidance/moving-dangerous-goods",
+      "title": "UK government: moving dangerous goods"
     }
   ],
   "resources": [
