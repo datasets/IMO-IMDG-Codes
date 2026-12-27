@@ -83,7 +83,7 @@
             ]
           },
           {
-            "calculate": "'Class ' + datum['un class'] + ': ' + datum['dangerous goods']",
+            "calculate": "({\"1\": \"1 Explosives\", \"2\": \"2 Gases\", \"3\": \"3 Flammable liquids\", \"4\": \"4 Flammable solids\", \"5\": \"5 Oxidizers\", \"6\": \"6 Toxic, infectious\", \"7\": \"7 Radioactive\", \"8\": \"8 Corrosive\", \"9\": \"9 Everything else\"})[datum['un class']]",
             "as": "label"
           }
         ],
@@ -101,7 +101,8 @@
             },
             "axis": {
               "title": null,
-              "labelLimit": 320
+              "labelFontSize": 12,
+              "labelLimit": 400
             }
           },
           "x": {
@@ -114,9 +115,18 @@
               ]
             },
             "axis": {
-              "title": "Divisions",
+              "title": "Kinds within the class",
               "tickMinStep": 1,
-              "format": "d"
+              "format": "d",
+              "values": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
             }
           },
           "tooltip": [
@@ -132,7 +142,8 @@
             }
           ]
         }
-      }
+      },
+      "description": "The nine classes of dangerous goods at sea, and how many kinds (divisions) each is split into. A bar of 1 means the class is not split."
     }
   ]
 }
